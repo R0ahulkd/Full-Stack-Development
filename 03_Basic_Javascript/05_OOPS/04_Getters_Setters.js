@@ -8,7 +8,7 @@ class User {
         return user.name[0].toUpperCase() + user.name.slice(1);
     }
 
-    set updatedName(name) { // Setter
+    set updatedName(name) { // Setter (Only take one variable at a time)
         this.name = name;
     }
 }
