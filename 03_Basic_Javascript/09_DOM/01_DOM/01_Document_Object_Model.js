@@ -9,3 +9,6 @@ console.log(body.children);
 function sayHello() {
     console.log("Hello");
 }
+
+let myHeading = document.getElementById("heading-1");
+console.log(myHeading);
