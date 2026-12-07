@@ -1,0 +1,75 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #000;
+  color: #fff;
+  font-family: "Roboto", sans-serif;
+}
+
+.container {
+  padding: 40px 54px;
+}
+
+h1 {
+  margin: 0;
+  font-size: 64px;
+  font-weight: 400;
+  line-height: 1.1;
+}
+
+.count-box {
+  width: 320px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #fff;
+  font-size: 18px;
+  font-weight: 300;
+  color: #ddd;
+}
+
+#count {
+  font-weight: 700;
+  color: #fff;
+}
+
+.error {
+  margin: 30px 0 0;
+  font-size: 16px;
+  font-weight: 300;
+  color: #c62828;
+}
+
+.buttons {
+  margin-top: 30px;
+  display: flex;
+  gap: 13px;
+}
+
+.btn {
+  width: 120px;
+  height: 30px;
+  border: none;
+  background: #f0f0f0;
+  color: #000;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.btn-clear {
+  background: #000;
+  color: #fff;
+  border: 1px solid #fff;
+}
+
+/* disabled look for Decrement at 0 */
+.btn:disabled {
+  background: #add8e6;
+  color: #7a8f99;
+  cursor: not-allowed;
+}
+
+.hidden {
+  display: none;
+}

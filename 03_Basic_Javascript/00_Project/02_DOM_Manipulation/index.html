@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DOM Manipulation</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <div class="container">
+    <h1>Counter using HTML</h1>
+
+    <div class="count-box">
+      Your current count is : <span id="count">1</span>
+    </div>
+
+    <p id="error" class="error hidden">Error : Cannot go below 0</p>
+
+    <div class="buttons">
+      <button id="decrement" class="btn">Decrement</button>
+      <button id="increment" class="btn">Increment</button>
+      <button id="clear" class="btn btn-clear hidden">Clear</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
